@@ -119,3 +119,6 @@
 [submodule "quickstart/confidential-gpu-accelerated-seismic-interpretation"]
 	path = quickstart/confidential-gpu-accelerated-seismic-interpretation
 	url = https://github.com/rh-ai-quickstart/confidential-gpu-accelerated-seismic-interpretation
+[submodule "quickstart/h2o-knowledge-mgmt"]
+	path = quickstart/h2o-knowledge-mgmt
+	url = https://github.com/rh-ai-quickstart/h2o-knowledge-mgmt
