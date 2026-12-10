@@ -119,3 +119,6 @@
 [submodule "quickstart/confidential-gpu-accelerated-seismic-interpretation"]
 	path = quickstart/confidential-gpu-accelerated-seismic-interpretation
 	url = https://github.com/rh-ai-quickstart/confidential-gpu-accelerated-seismic-interpretation
+[submodule "quickstart/slo-forecasting-predictive-scaling"]
+	path = quickstart/slo-forecasting-predictive-scaling
+	url = https://github.com/rh-ai-quickstart/slo-forecasting-predictive-scaling.git
