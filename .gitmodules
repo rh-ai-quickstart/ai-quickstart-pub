@@ -119,3 +119,6 @@
 [submodule "quickstart/confidential-gpu-accelerated-seismic-interpretation"]
 	path = quickstart/confidential-gpu-accelerated-seismic-interpretation
 	url = https://github.com/rh-ai-quickstart/confidential-gpu-accelerated-seismic-interpretation
+[submodule "quickstart/ai-supply-chain-agent"]
+	path = quickstart/ai-supply-chain-agent
+	url = https://github.com/rh-ai-quickstart/ai-supply-chain-agent
