@@ -119,3 +119,6 @@
 [submodule "quickstart/confidential-gpu-accelerated-seismic-interpretation"]
 	path = quickstart/confidential-gpu-accelerated-seismic-interpretation
 	url = https://github.com/rh-ai-quickstart/confidential-gpu-accelerated-seismic-interpretation
+[submodule "quickstart/ai-driven-network-remediation"]
+	path = quickstart/ai-driven-network-remediation
+	url = https://github.com/rh-ai-quickstart/ai-driven-network-remediation.git
